@@ -1,7 +1,5 @@
 <div align="center">
-  <img src="./assets/abstract-vision-header.svg" alt="Jiashuo Chang — Computer Vision and Applied AI" width="100%"/>
-
-  <a href="https://sjhpcjs.github.io/">Website</a> &nbsp;·&nbsp; <a href="https://scholar.google.com/citations?user=r0VXh14AAAAJ&amp;hl=en">Google Scholar</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/%E5%98%89%E7%A1%95-%E5%B8%B8-8022aa276/?locale=en_US">LinkedIn</a>
+  <img src="./assets/abstract-vision-header.svg" alt="Jiashuo Chang — Computer Vision and Applied AI" width="100%" align="top"/><br/><a href="https://sjhpcjs.github.io/"><img src="./assets/navigation/website.svg" alt="Website" width="33.33%" align="top"/></a><a href="https://scholar.google.com/citations?user=r0VXh14AAAAJ&amp;hl=en"><img src="./assets/navigation/scholar.svg" alt="Google Scholar" width="33.33%" align="top"/></a><a href="https://www.linkedin.com/in/%E5%98%89%E7%A1%95-%E5%B8%B8-8022aa276/?locale=en_US"><img src="./assets/navigation/linkedin.svg" alt="LinkedIn" width="33.33%" align="top"/></a>
 </div>
 
 ## Education
