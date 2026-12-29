@@ -1,87 +1,18 @@
 <div align="center">
-  <img src="./assets/computer-vision-header.svg" alt="Jiashuo Chang — Computer Vision and Applied AI" width="100%"/>
+  <img src="./assets/abstract-vision-header.svg" alt="Jiashuo Chang — Computer Vision and Applied AI" width="100%"/>
 
-  <br/>
-
-  <a href="https://sjhpcjs.github.io/"><img src="https://img.shields.io/badge/Personal_Website-263D54?style=flat-square&logo=githubpages&logoColor=white" alt="Personal Website"/></a>
-  <a href="https://scholar.google.com/citations?user=r0VXh14AAAAJ&amp;hl=en"><img src="https://img.shields.io/badge/Google_Scholar-263D54?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
-  <a href="https://www.linkedin.com/in/%E5%98%89%E7%A1%95-%E5%B8%B8-8022aa276/?locale=en_US"><img src="https://img.shields.io/badge/LinkedIn-263D54?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-
+  <a href="https://sjhpcjs.github.io/">Website</a> &nbsp;·&nbsp; <a href="https://scholar.google.com/citations?user=r0VXh14AAAAJ&amp;hl=en">Google Scholar</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/%E5%98%89%E7%A1%95-%E5%B8%B8-8022aa276/?locale=en_US">LinkedIn</a>
 </div>
 
-I'm Jiashuo Chang, a Master of Computing (Applied Artificial Intelligence) student at **Nanyang Technological University, Singapore**, with a background in computing science from Central South University and the University of Dundee. My research focuses on understanding visual quality, building human-annotated datasets, and developing explainable AI models.
+**Master of Computing (Applied AI), NTU Singapore** · BSc Computing Science, University of Dundee (First Class Honours) / Central South University.
 
-## Research projects
+## Research
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [MMP-2K](https://github.com/Future-IQA/MMP-2k)
-<strong>IEEE ICIP 2025 · Co-first author</strong>
-
-A multi-labeled macro photography image quality assessment benchmark comprising 2,000 images with human quality scores and fine-grained distortion annotations.
-
-[Paper](https://arxiv.org/abs/2505.19065) · [Dataset](https://huggingface.co/datasets/MMP-2k/MMP-2k) · [Annotation platform](https://github.com/SJHPCJS/MMP-2K-Subjective-Study-Platform)
-
-</td>
-<td width="50%" valign="top">
-
-### [MTL-XMPIQA](https://github.com/Future-IQA/MTL-XMPIQA)
-<strong>Explainable IQA · First author</strong>
-
-A multi-task model for jointly predicting overall image quality, distortion presence, spatial location, severity, and localized degradation maps.
-
-[Research code](https://github.com/Future-IQA/MTL-XMPIQA)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [CO-AID](https://github.com/Future-IQA/CO-AID)
-<strong>IEEE MMSP 2026 · Second author</strong>
-
-<em>When Composition Doesn't Add Up</em> — a human-centered study and dataset for identifying compositional defects in AI-generated images.
-
-[Research repository](https://github.com/Future-IQA/CO-AID)
-
-</td>
-<td width="50%" valign="top">
-
-### [PSYNAV](https://github.com/SJHPCJS/PSYNAV)
-<strong>AICSIP 2025 · First author</strong>
-
-User-needs research and participatory design of AI psychological assistants, exploring human–AI interaction and user-centered system design.
-
-[Paper](https://ace.ewapub.com/article/view/32664) · [Source code](https://github.com/SJHPCJS/PSYNAV)
-
-</td>
-</tr>
-</table>
-
-## Engineering projects
-
-| Project | Focus |
-| :--- | :--- |
-| [MMP-2K Subjective Study Platform](https://github.com/SJHPCJS/MMP-2K-Subjective-Study-Platform) | Human-in-the-loop annotation, Flask APIs, Vue, data visualization |
-| [Medical Equipment Lifecycle Management](https://github.com/SJHPCJS/Medical-Equipment-Lifecycle-Management-System) | Team project; Spring Boot, Vue 3, MySQL, role-based workflows |
-
-## Technical toolkit
-
-`Python` `PyTorch` `Java` `C++` `TypeScript` `Vue` `Flask` `Spring Boot` `MySQL` `Git` `Linux`
-
-## Education
-
-| Institution | Programme |
-| :--- | :--- |
-| Nanyang Technological University | Master of Computing in Applied Artificial Intelligence, 2026–2027 (expected) |
-| University of Dundee / Central South University | BSc Computing Science / Computer Science and Technology, 2022–2026 · First Class Honours |
-
----
-
-<div align="center">
-
-[Personal website](https://sjhpcjs.github.io/) &nbsp;·&nbsp; [Google Scholar](https://scholar.google.com/citations?user=r0VXh14AAAAJ&hl=en) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/%E5%98%89%E7%A1%95-%E5%B8%B8-8022aa276/?locale=en_US)
-
-</div>
+- **[MMP-2K](https://github.com/Future-IQA/MMP-2k)** · IEEE ICIP 2025 · Co-first author  
+  Multi-labeled macro photography IQA benchmark of 2,000 images. [Paper](https://arxiv.org/abs/2505.19065) · [Dataset](https://huggingface.co/datasets/MMP-2k/MMP-2k) · [Annotation platform](https://github.com/SJHPCJS/MMP-2K-Subjective-Study-Platform)
+- **[MTL-XMPIQA](https://github.com/Future-IQA/MTL-XMPIQA)** · First author  
+  Multi-task learning for explainable macro photography IQA.
+- **[CO-AID](https://github.com/Future-IQA/CO-AID)** · IEEE MMSP 2026 · Second author  
+  Human-centered assessment of compositional defects in AI-generated images.
+- **[PSYNAV](https://github.com/SJHPCJS/PSYNAV)** · AICSIP 2025 · First author  
+  User needs and design of AI psychological assistants. [Paper](https://ace.ewapub.com/article/view/32664)
