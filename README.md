@@ -4,7 +4,22 @@
   <a href="https://sjhpcjs.github.io/">Website</a> &nbsp;·&nbsp; <a href="https://scholar.google.com/citations?user=r0VXh14AAAAJ&amp;hl=en">Google Scholar</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/%E5%98%89%E7%A1%95-%E5%B8%B8-8022aa276/?locale=en_US">LinkedIn</a>
 </div>
 
-**Master of Computing (Applied AI), NTU Singapore** · BSc Computing Science, University of Dundee (First Class Honours) / Central South University.
+## Education
+
+<table>
+  <tr>
+    <td width="86" align="center" valign="middle"><a href="https://www.ntu.edu.sg/"><img src="./assets/education/ntu.jpg" width="54" alt="NTU coat of arms"/></a></td>
+    <td><strong>Nanyang Technological University</strong><br/>Master of Computing in Applied Artificial Intelligence · 2026–2027 (expected)</td>
+  </tr>
+  <tr>
+    <td width="86" align="center" valign="middle"><a href="https://www.csu.edu.cn/"><img src="./assets/education/csu.jpg" width="48" alt="Central South University emblem"/></a></td>
+    <td><strong>Central South University</strong><br/>BSc Computer Science and Technology · 2022–2026</td>
+  </tr>
+  <tr>
+    <td width="86" align="center" valign="middle"><a href="https://www.dundee.ac.uk/"><img src="./assets/education/dundee.png" width="68" alt="University of Dundee shield"/></a></td>
+    <td><strong>University of Dundee</strong><br/>BSc Computing Science · First Class Honours · 2022–2026</td>
+  </tr>
+</table>
 
 ## Research
 
