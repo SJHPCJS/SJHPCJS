@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/research-world.svg" alt="Jiashuo Chang — Computer Vision and Applied AI" width="100%"/>
+  <img src="./assets/computer-vision-header.svg" alt="Jiashuo Chang — Computer Vision and Applied AI" width="100%"/>
 
   <br/>
 
