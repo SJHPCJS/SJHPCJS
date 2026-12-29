@@ -1,13 +1,12 @@
 <div align="center">
-  <img src="./assets/research-world.svg" alt="Jiashuo Chang | Research World — Applied AI and Computer Vision" width="100%"/>
+  <img src="./assets/research-world.svg" alt="Jiashuo Chang — Computer Vision and Applied AI" width="100%"/>
 
   <br/>
 
-  <a href="https://sjhpcjs.github.io/"><img src="https://img.shields.io/badge/Personal_Website-123D36?style=for-the-badge&logo=githubpages&logoColor=white" alt="Personal Website"/></a>
-  <a href="https://scholar.google.com/citations?user=r0VXh14AAAAJ&amp;hl=en"><img src="https://img.shields.io/badge/Google_Scholar-176C70?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
-  <a href="https://www.linkedin.com/in/%E5%98%89%E7%A1%95-%E5%B8%B8-8022aa276/?locale=en_US"><img src="https://img.shields.io/badge/LinkedIn-146B91?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://sjhpcjs.github.io/"><img src="https://img.shields.io/badge/Personal_Website-263D54?style=flat-square&logo=githubpages&logoColor=white" alt="Personal Website"/></a>
+  <a href="https://scholar.google.com/citations?user=r0VXh14AAAAJ&amp;hl=en"><img src="https://img.shields.io/badge/Google_Scholar-263D54?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
+  <a href="https://www.linkedin.com/in/%E5%98%89%E7%A1%95-%E5%B8%B8-8022aa276/?locale=en_US"><img src="https://img.shields.io/badge/LinkedIn-263D54?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
-  <p><strong>Applied AI · Computer Vision · Image Quality Assessment · Explainable AI</strong></p>
 </div>
 
 I'm Jiashuo Chang, a Master of Computing (Applied Artificial Intelligence) student at **Nanyang Technological University, Singapore**, with a background in computing science from Central South University and the University of Dundee. My research focuses on understanding visual quality, building human-annotated datasets, and developing explainable AI models.
@@ -66,7 +65,6 @@ User-needs research and participatory design of AI psychological assistants, exp
 | Project | Focus |
 | :--- | :--- |
 | [MMP-2K Subjective Study Platform](https://github.com/SJHPCJS/MMP-2K-Subjective-Study-Platform) | Human-in-the-loop annotation, Flask APIs, Vue, data visualization |
-| [Nonogram Solver](https://github.com/SJHPCJS/nonogram-solver) | Dynamic programming, constraint propagation, deterministic search |
 | [Medical Equipment Lifecycle Management](https://github.com/SJHPCJS/Medical-Equipment-Lifecycle-Management-System) | Team project; Spring Boot, Vue 3, MySQL, role-based workflows |
 
 ## Technical toolkit
