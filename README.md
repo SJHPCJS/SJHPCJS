@@ -6,9 +6,18 @@
 
 ## Education
 
-<a href="https://www.ntu.edu.sg/"><img src="./assets/education/ntu.jpg" width="23" alt="NTU"/></a> &nbsp; **Nanyang Technological University** — Master of Computing (Applied AI), 2026–2027 (expected)  
-<a href="https://www.csu.edu.cn/"><img src="./assets/education/csu.jpg" width="20" alt="CSU"/></a> &nbsp; **Central South University** — BSc Computer Science and Technology, 2022–2026  
-<a href="https://www.dundee.ac.uk/"><img src="./assets/education/dundee.png" width="28" alt="Dundee"/></a> &nbsp; **University of Dundee** — BSc Computing Science, First Class Honours, 2022–2026
+<p>
+  <a href="https://www.ntu.edu.sg/"><img src="./assets/education/ntu.jpg" width="22" height="22" align="middle" alt="NTU"/></a>&nbsp; <strong>Nanyang Technological University</strong><br/>
+  &emsp;&nbsp;&nbsp;&nbsp; Master of Computing (Applied AI) · 2026–2027 (expected)
+</p>
+<p>
+  <a href="https://www.csu.edu.cn/"><img src="./assets/education/csu.jpg" width="22" height="22" align="middle" alt="CSU"/></a>&nbsp; <strong>Central South University</strong><br/>
+  &emsp;&nbsp;&nbsp;&nbsp; BSc Computer Science and Technology · 2022–2026
+</p>
+<p>
+  <a href="https://www.dundee.ac.uk/"><img src="./assets/education/dundee.png" width="22" height="22" align="middle" alt="Dundee"/></a>&nbsp; <strong>University of Dundee</strong><br/>
+  &emsp;&nbsp;&nbsp;&nbsp; BSc Computing Science · First Class Honours · 2022–2026
+</p>
 
 ## Research
 
